@@ -60,6 +60,25 @@
             <p class="section-intro">Newest first. Mostly the things that didn't work the first time.</p>
 
             <div class="lab-note">
+                <div class="note-date">2026.12.10</div>
+                <h3 class="note-title">Read the Defaults After Every Upgrade</h3>
+                <div class="note-content">
+                    <p>The personal agent's major version upgrade was one command with a backup flag, and its output reported no problems. Reading the new config and the logs afterwards found three: web searches leaving the house, telemetry switched on, and a memory feature that had been broken since long before the upgrade. None of them affected whether the chat answered, which is why nothing had flagged them.</p>
+                    <div class="note-link"><a href="/projects.html#agent">$ cat projects.html#agent →</a></div>
+                </div>
+            </div>
+
+            <div class="lab-note">
+                <div class="note-date">2026.11.25</div>
+                <h3 class="note-title">Proving a Radio Is Dead</h3>
+                <div class="note-content">
+                    <p>A new voice satellite board scanned and found zero Wi-Fi networks, eight feet from an access point. Every config change produced the same log, so the log alone couldn't separate a bad build from bad hardware. A minimal test firmware with nothing but Wi-Fi in it failed the same way, which cleared the voice firmware. Then the board was set to broadcast its own access point, and a phone could see it and join, so the transmitter worked and the receiver didn't.</p>
+                    <p>Those two results went into the return request. The replacement board is one of the two now running in the house.</p>
+                    <div class="note-link"><a href="/projects.html#voice">$ cat projects.html#voice →</a></div>
+                </div>
+            </div>
+
+            <div class="lab-note">
                 <div class="note-date">2026.11.25</div>
                 <h3 class="note-title">Thirty Hours Off the Network</h3>
                 <div class="note-content">
